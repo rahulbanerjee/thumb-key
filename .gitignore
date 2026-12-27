@@ -18,3 +18,7 @@ app/schemas
 .kotlin
 build.sh
 deploy_to_device.sh
+
+# local build helper / logs (poppy)
+/run-build.sh
+/*.log
